@@ -1,4 +1,4 @@
-# FreeTils
+# How to setup and use
 
 ## Install
 * install php 7/8 (I use the internal web server of php for now)
