@@ -3,8 +3,8 @@
 ## Install
 * install php 7/8 (I use the internal web server of php for now)
 * dwl freeTils-linux
-* chmod +x freeTils
-* ./freeTils
+* `chmod +x freeTils`
+* `./freeTils`
 
 ## Configure your stb and your computer
 * Your stb **MUST** have the "developer option" activated on your stb. (in system settings)
