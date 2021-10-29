@@ -8,6 +8,9 @@ It can already do (only for revolution and delta) :
 * deploy qml app on stb
 * display logs
 
+See help section [FreeTils Help](https://github.com/galliume/freeTils/wiki/Help)
+
+
 This tool will be able to :
 
 * launch app with qmlscene
