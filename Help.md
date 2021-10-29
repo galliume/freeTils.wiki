@@ -8,7 +8,7 @@
 
 ## Configure your stb and your computer
 * Your stb **MUST** have the "developer option" activated on your stb. (in system settings)
-* Your computer **MUST** be on the same network of your stb. (I use a second usb network card)
+* Your computer **MUST** be on the same network of your stb. (I am using a second usb network card)
 
 ## Usage
 * First, select the folder where your QML app is by clicking on the orange area of "Selected folder"
