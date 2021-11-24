@@ -2,12 +2,19 @@
 
 ## Install
 * You have to fill your freebox develop id per category and per stb (all given by Free on demand) in the manifest.json :
-`    "net_wan": "required",
+`    
+"net_wan": "required",
+
     "net_gw": "required",
+
     "net_lan": "required",
+
     "fbxbus": "required,FREEBOXBUSID1,FREEBOXBUSID2",
+
     "net_exttv": "required,FREEBOXEXTTVID1,FREEBOXEXTTVID2",
+
     "net_localhost": "required,FREEBOXNETLOCALHOSTID1,FREEBOXNETLOCALHOSTID2"
+
 `
 * install php 7/8 (I use the internal web server of php for now)
 * To be able to use the QML launcher, the freebox library libfbxqml must be installed in "<rootAppFolder>/vendor/libfbxqml"
