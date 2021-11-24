@@ -23,4 +23,6 @@
 * Then select the targeted stb in the freebox list IP
 * Finally click "Deploy". Your app should be loaded on the stb and logs should start to appear in the blank area.
 
+## Free Documentation
+* You can find the free qml library documentation here : [Freebox Qml Library](https://dev.freebox.fr/sdk/libfbxqml/)
 _The "launch" button is not ready yet, it will be used to start the app with qmlScene._
