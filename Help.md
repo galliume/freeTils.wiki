@@ -31,6 +31,7 @@ To be able to deploy on the mini 4k, many steps are mandatories :
 * First, you need to declare your service at Free and having your own preprod / prod server.
 * In your application you must add a WebSocketServer like this : 
 
+```
 property string url: ""
 
 
@@ -59,6 +60,7 @@ WebSocketServer {
       });
     }
   }
+```
 
 * Freetils will then try to connect to this websocket and the load to use your local main.qml to start your local app on the mini 4k without any apk or stb modifications.
 * Fill your stb IP:PORT
