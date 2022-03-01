@@ -26,6 +26,8 @@
 
 ## Android Mini4K
 
+_* it's in the branch : mini4k, it's working but not very polished yet_
+
 To be able to deploy on the mini 4k, many steps are mandatories :
 
 * You need ADB (android debug bridge)
