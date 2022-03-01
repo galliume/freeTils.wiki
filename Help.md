@@ -41,7 +41,7 @@ function handleUrl(action, url) {
 
 WebSocketServer {
     id: _server
-    port: 1337
+    port: 8282
     host: "0.0.0.0"
     listen: true
     accept: true
