@@ -62,7 +62,7 @@ WebSocketServer {
   }
 ```
 
-* Freetils will then try to connect to this websocket and the load to use your local main.qml to start your local app on the mini 4k without any apk or stb modifications.
+* Freetils will then try to connect to this websocket and then use your local main.qml to start your local app on the mini 4k without any apk or stb modifications.
 * Fill your stb IP:PORT
 * Start FreeTils, click "connect ADB", it connects ADB to your box if everything is fine.
 * then "start on mini 4k" to launch your application on the prod / preprod side (we need the websocket server here)
