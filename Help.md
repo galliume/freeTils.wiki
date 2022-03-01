@@ -31,33 +31,34 @@ To be able to deploy on the mini 4k, many steps are mandatories :
 * First, you need to declare your service at Free and having your own preprod / prod server.
 * In your application you must add a WebSocketServer like this : 
 
-`property string url: ""`
+property string url: ""
 
-`function handleUrl(action, url) {`
-    `_self.url = url;`
-  `}`
 
-  `WebSocketServer {`
-    `id: _server`
-    `port: 8282`
-    `host: "0.0.0.0"`
-    `listen: true`
-    `accept: true`
-    `onClientConnected: {`
-      `webSocket.textMessageReceived.connect(function (message) {`
-        `const json = JSON.parse(message);`
-        `if (json["entry_point"]) {`
-          `_self.url = json["deeplink"] || _self.url;`
-          `loader.setSource(json["entry_point"]);`
-          `instancePicker.visible = false;`
-        `} else {`
-          `_self.url = "";`
-          `loader.setSource("");`
-          `instancePicker.visible = true;`
-        `}`
-      `});`
-    `}`
-  `}`
+function handleUrl(action, url) {
+    _self.url = url;
+  }
+
+WebSocketServer {
+    id: _server
+    port: 1337
+    host: "0.0.0.0"
+    listen: true
+    accept: true
+    onClientConnected: {
+      webSocket.textMessageReceived.connect(function (message) {
+        const json = JSON.parse(message);
+        if (json["entry_point"]) {
+          _self.url = json["deeplink"] || _self.url;
+          loader.setSource(json["entry_point"]);
+          instancePicker.visible = false;
+        } else {
+          _self.url = "";
+          loader.setSource("");
+          instancePicker.visible = true;
+        }
+      });
+    }
+  }
 
 * Freetils will then try to connect to this websocket and the load to use your local main.qml to start your local app on the mini 4k without any apk or stb modifications.
 * Fill your stb IP:PORT
