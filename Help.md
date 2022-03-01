@@ -28,7 +28,8 @@
 
 To be able to deploy on the mini 4k, many steps are mandatories :
 
-* First, you need to declare your service at Free and having your own preprod / prod server. You need your application to use android activity, like this :
+* You need ADB (android debug bridge)
+* You need to declare your service at Free and having your own preprod / prod server. You need your application to use android activity, like this :
 
 ```
 adb connect YOUR_MINI_4K_IP
