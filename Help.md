@@ -24,6 +24,47 @@
 * Finally click "Deploy". Your app should be loaded on the stb and logs should start to appear in the blank area.
 * You can launch your application on your computer (without stb) with the Launch button
 
+## Android Mini4K
+
+To be able to deploy on the mini 4k, many steps are mandatories :
+
+* First, you need to declare your service at Free and having your own preprod / prod server.
+* In your application you must add a WebSocketServer like this : 
+
+`property string url: ""`
+
+`function handleUrl(action, url) {`
+    `_self.url = url;`
+  `}`
+
+  `WebSocketServer {`
+    `id: _server`
+    `port: 8282`
+    `host: "0.0.0.0"`
+    `listen: true`
+    `accept: true`
+    `onClientConnected: {`
+      `webSocket.textMessageReceived.connect(function (message) {`
+        `const json = JSON.parse(message);`
+        `if (json["entry_point"]) {`
+          `_self.url = json["deeplink"] || _self.url;`
+          `loader.setSource(json["entry_point"]);`
+          `instancePicker.visible = false;`
+        `} else {`
+          `_self.url = "";`
+          `loader.setSource("");`
+          `instancePicker.visible = true;`
+        `}`
+      `});`
+    `}`
+  `}`
+
+* Freetils will then try to connect to this websocket and the load to use your local main.qml to start your local app on the mini 4k without any apk or stb modifications.
+* Fill your stb IP:PORT
+* Start FreeTils, click "connect ADB", it connects ADB to your box if everything is fine.
+* then "start on mini 4k" to launch your application on the prod / preprod side (we need the websocket server here)
+* finally "deploy on mini 4k" to tell the server side websocket to load your local application.
+
 ## Free Documentation
 * You can find the free qml library documentation here : [Freebox Qml Library](https://dev.freebox.fr/sdk/libfbxqml/)
 * You can find the free git repository here : [libfbxqml library for free's stb](https://github.com/fbx/libfbxqml)
