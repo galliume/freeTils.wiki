@@ -28,7 +28,15 @@
 
 To be able to deploy on the mini 4k, many steps are mandatories :
 
-* First, you need to declare your service at Free and having your own preprod / prod server.
+* First, you need to declare your service at Free and having your own preprod / prod server. You need your application to use android activity, like this :
+
+```
+adb connect 192.168.1.9
+adb shell
+pm clear fr.freebox.qmllauncher
+am start -a "android.intent.action.VIEW" -d "vodservice://YOUR_APPLICATION_NAME"
+```
+
 * In your application you must add a WebSocketServer like this : 
 
 ```
