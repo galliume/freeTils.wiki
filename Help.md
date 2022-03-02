@@ -79,6 +79,8 @@ WebSocketServer {
 * then "start on mini 4k" to launch your application on the prod / preprod side (we need the websocket server here)
 * finally "deploy on mini 4k" to tell the server side websocket to load your local application.
 
+![Screenshot from 2022-03-02 12-16-03](https://user-images.githubusercontent.com/37900220/156351633-7911562c-f40d-4eb9-9bad-66001092db72.png)
+
 ## Free Documentation
 * You can find the free qml library documentation here : [Freebox Qml Library](https://dev.freebox.fr/sdk/libfbxqml/)
 * You can find the free git repository here : [libfbxqml library for free's stb](https://github.com/fbx/libfbxqml)
